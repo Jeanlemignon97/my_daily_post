@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "268353989850",
+    "project_id": "mytask-d99db",
+    "storage_bucket": "mytask-d99db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268353989850:android:62f86737b64af3316289e3",
+        "android_client_info": {
+          "package_name": "com.jbikie.task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjsj65kpK2xIdnErzFYRTxkJPnwQWf-QQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268353989850:android:90da613e1e2649ed6289e3",
+        "android_client_info": {
+          "package_name": "com.jbikie.task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjsj65kpK2xIdnErzFYRTxkJPnwQWf-QQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
